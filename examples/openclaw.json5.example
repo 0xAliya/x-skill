@@ -1,0 +1,12 @@
+{
+  skills: {
+    entries: {
+      "apidance-graphql": {
+        enabled: true,
+        env: {
+          API_DANCE_KEY: "YOUR_APIDANCE_API_KEY"
+        }
+      }
+    }
+  }
+}
